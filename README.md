@@ -1,271 +1,127 @@
 # Rental Recommendation System
 
-## Project Overview
+An academic, notebook-based recommendation prototype for rental listings. The project explores content-based, collaborative-filtering, and hybrid recommendations, then brings them together in an interactive Google Colab workflow.
 
-The **Rental Recommendation System** is a machine learning project designed to help users discover rental properties based on their preferences and interests.
+## What it does
 
-Finding a suitable rental property can be challenging because users need to consider several factors, such as price, location, number of bedrooms, bathrooms, property size, and property descriptions.
+- Recommends listings to existing users with content-based filtering (CBF), collaborative filtering (CF), or a hybrid of both.
+- Supports new users with preference-based and cold-start recommendation strategies that do not require interaction history.
+- Filters listings using user preferences such as budget, bedrooms, bathrooms, property size, location, and keywords.
+- Evaluates recommendation approaches and saves models, metrics, sample recommendations, and system-validation results.
 
-This project develops and compares three recommendation techniques to provide relevant rental property recommendations:
+The final notebook provides an interactive Colab interface, including recommendation export.
 
-1. **Content-Based Filtering (CBF)**
-2. **User-Based Collaborative Filtering (User-Based CF)**
-3. **Matrix Factorization (MF)**
+## Recommendation methods
 
-The main objective is to explore how different recommendation algorithms work, compare their performance, and identify an appropriate approach for recommending rental properties.
+### Content-based filtering
 
----
+Ranks listings by their similarity to a user's preferences and listing features. The saved CBF representation combines:
 
-## Project Objectives
-
-- Develop a machine learning-based rental recommendation system.
-- Process and prepare rental property data for recommendation.
-- Implement three different recommendation techniques.
-- Recommend properties based on property characteristics and user preferences.
-- Compare the recommendation approaches.
-- Analyze the strengths and limitations of each recommendation technique.
-
----
-
-## Dataset
-
-The primary dataset used in this project is the **Apartments for Rent Classified Dataset (100K)** from the UCI Machine Learning Repository.
-
-**Dataset Information:**
-
-- Original records: 99,492
-- Original features: 22
-- Final cleaned records: 99,403
-- Rental type: Monthly rentals
-
-### Important Features
-
-| Feature | Description |
-|---|---|
-| price | Monthly rental price |
-| bedrooms | Number of bedrooms |
-| bathrooms | Number of bathrooms |
-| square_feet | Property size |
-| cityname | City of the property |
-| state | State of the property |
-| title | Property title |
-| body | Property description |
-| amenities | Available property facilities |
-| pets_allowed | Pet policy |
-
-### Data Preprocessing
-
-The following preprocessing steps were performed:
-
-- Handled missing values.
-- Removed duplicate records.
-- Checked invalid and negative numerical values.
-- Filtered the dataset to include monthly rentals only.
-- Applied logarithmic transformations to selected numerical features.
-- Standardized numerical features.
-- Prepared text and location features for recommendation.
-
----
-
-## Recommendation Algorithms
-
-### 1. Content-Based Filtering (CBF)
-
-Content-Based Filtering recommends properties that are similar to a property based on its characteristics.
-
-The system analyzes:
-
-- Property title and description.
-- Amenities.
-- Location.
-- Price.
-- Bedrooms and bathrooms.
-- Property size.
-
-**Techniques used:**
-
-- TF-IDF Vectorization for text features.
-- Cosine Similarity for measuring text and location similarity.
-- Standardization for numerical features.
-- Weighted similarity to combine different feature groups.
-
-The final hybrid similarity combines:
-
-| Feature Group | Weight |
+| Feature group | Weight |
 |---|---:|
-| Text Similarity | 40% |
-| Location Similarity | 30% |
-| Numerical Similarity | 30% |
+| Text | 40% |
+| Location | 30% |
+| Numeric features | 30% |
 
-Properties with higher similarity scores are considered more relevant recommendations.
+The numeric features include price, bedrooms, bathrooms, and square footage. Text and location similarity use vectorized listing data; the model artifacts include a 30,000-feature text matrix and a location matrix.
 
-### 2. User-Based Collaborative Filtering (User-Based CF)
+### Collaborative filtering
 
-User-Based Collaborative Filtering recommends properties by identifying users with similar rental preferences.
+Uses simulated user-listing interactions. The saved matrix-factorization configuration uses 50 latent factors, a 0.01 learning rate, 0.02 regularization, and 30 epochs.
 
-The main idea is that users who have similar preferences may be interested in similar properties.
+### Hybrid and cold-start recommendations
 
-**Main steps:**
+The final system combines normalized CBF and CF scores with equal weights (50% each). Listings without a CF score receive a neutral score rather than a fabricated prediction. Previously interacted-with listings are excluded.
 
-- Create a user-property interaction matrix.
-- Calculate similarities between users using Cosine Similarity.
-- Identify the most similar users.
-- Select the top 50 nearest neighbors (K = 50).
-- Predict user preferences based on similar users' interactions.
-- Recommend properties with the highest predicted preferences.
+For users without interaction history, the system supports preference-based, keyword-based, constraint-based, and general-catalog fallback recommendations.
 
-The project uses simulated user-property interactions to support collaborative filtering because the original rental dataset does not provide actual user interaction histories.
+## Data and evaluation
 
-### 3. Matrix Factorization (MF)
+The source rental catalog is the Apartments for Rent Classified Dataset (100K), attributed in the notebooks to the UCI Machine Learning Repository. The project reports 99,492 original records and 99,403 cleaned listings with 27 features.
 
-Matrix Factorization is another Collaborative Filtering technique that discovers hidden patterns in user preferences.
+Because the source catalog has no user interaction history, the project creates **simulated** renter profiles and interactions. The saved experiment uses 5,000 users, 200,000 training interactions, and 50,000 test interactions. These are not observations of real renter behavior.
 
-It decomposes the user-property interaction matrix into two smaller matrices:
+The corrected research summary reports the following Top-10 results across 4,801 evaluation users:
 
-- User latent factor matrix.
-- Property latent factor matrix.
+| Model | Precision@10 | Recall@10 | NDCG@10 | Hit rate |
+|---|---:|---:|---:|---:|
+| Hybrid | 0.00340 | 0.01118 | 0.00797 | 3.31% |
+| CF | 0.00185 | 0.00527 | 0.00389 | 1.81% |
+| CBF | 0.00004 | 0.00011 | 0.00009 | 0.04% |
 
-These latent factors help the system identify hidden relationships between users and properties.
+These are results from the saved corrected experiment, not a guarantee of real-world recommendation quality. The project documentation notes that this experiment was designed after inspecting an earlier evaluation, so it is not an untouched independent final test. Functional checks validate application behavior, not user satisfaction.
 
-**Model Configuration:**
+**Availability limitation:** listings are historical data; the system does not verify whether a property is currently available.
 
-| Parameter | Value |
-|---|---:|
-| Latent Factors | 50 |
-| Learning Rate | 0.01 |
-| Regularization | 0.02 |
-| Epochs | 30 |
-| Random Seed | 42 |
-
-The model learns user and property representations through training and uses their predicted interaction scores to recommend properties.
-
----
-
-## Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| Pandas | Data manipulation |
-| NumPy | Numerical computation |
-| Scikit-learn | Machine learning and similarity calculations |
-| TF-IDF | Text feature extraction |
-| Cosine Similarity | Similarity measurement |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| Jupyter Notebook | Development and experimentation |
-
----
-
-## 📂 Project Structure
+## Repository contents
 
 ```text
-Rental-Recommendation-System/
-│
-├── Dataset/
-│   └── apartments_for_rent_classified_100K.csv
-│
-├── Notebooks/
-│   ├── 01_Data_Preprocessing.ipynb
-│   ├── 02_Content_Based_Filtering.ipynb
-│   ├── 03_User_Based_CF.ipynb
-│   ├── 04_Matrix_Factorization.ipynb
-│   └── 05_Model_Comparison.ipynb
-│
-├── README.md
-│
-└── requirements.txt
+.
+├── Rental_Content_Based_Filtering.ipynb       # Cleaning, CBF, and CBF evaluation
+├── Collaborative_Filtering.ipynb              # Simulated users/interactions and CF
+├── Hybrid_Recommendation.ipynb                 # Hybrid model and comparison
+├── 04_Model_Evaluation_and_Optimization.ipynb  # Evaluation and model optimization
+├── 05_Final_Rental_Recommendation_System.ipynb # Final interactive Colab system
+├── apartments_for_rent_classified_100K.csv     # Original rental catalog
+└── Hybrid_Recommendation_Data/
+    ├── final_cleaned_rental_dataset.csv
+    ├── model files, feature matrices, and interaction splits
+    ├── Corrected_Experiment/
+    ├── Final_Model/
+    ├── Model_Optimization/
+    └── Final_Rental_System/
+        ├── Documentation/
+        ├── Research_Evaluation/
+        ├── Sample_Recommendations/
+        ├── System_Validation/
+        └── Visualizations/
 ```
 
-*Note: The structure above is a suggested organization. Adjust the filenames and folders to match the actual project files.*
+`Hybrid_Recommendation_Data/Final_Rental_System/README.md` contains additional notes about the packaged final system. The `final_system_manifest.json` records its artifact verification results.
 
----
+## Getting started
 
-## Installation and Setup
+### Get the project and large files
 
-### 1. Clone the Repository
+Two large artifacts are stored with Git LFS. Install Git LFS before cloning so those files are downloaded rather than leaving only pointer files:
 
 ```bash
-git clone <repository-url>
+git lfs install
+git clone https://github.com/linsok/Smart-Rental-Recommendation-System.git
+cd Smart-Rental-Recommendation-System
 ```
 
-### 2. Navigate to the Project Directory
+### Run the notebooks
 
-```bash
-cd Rental-Recommendation-System
-```
+The notebooks were developed for Google Colab and contain Colab-specific Drive and file paths. The documented final workflow uses a mounted Google Drive folder named `Hybrid_Recommendation_Data`.
 
-### 3. Install Required Libraries
+1. Open the notebooks in the order below. Use the existing saved artifacts if you only want to explore the final system.
+2. Make the original catalog available at `/content/apartments_for_rent_classified_100K.csv` for the data-cleaning workflow.
+3. Make the cleaned catalog available at `/content/final_cleaned_rental_dataset.csv` for the collaborative-filtering and hybrid workflows.
+4. Mount Google Drive and ensure the generated or saved artifacts are in `/content/drive/MyDrive/Hybrid_Recommendation_Data`, as expected by the notebooks.
+5. Run the notebooks in sequence:
+   1. `Rental_Content_Based_Filtering.ipynb`
+   2. `Collaborative_Filtering.ipynb`
+   3. `Hybrid_Recommendation.ipynb`
+   4. `04_Model_Evaluation_and_Optimization.ipynb`
+   5. `05_Final_Rental_Recommendation_System.ipynb`
 
-```bash
-pip install -r requirements.txt
-```
+The evaluation and final-system notebooks load previously saved datasets and models from Drive. If running outside Colab, adjust their Drive and `/content` paths and install compatible dependencies first. There is no root `requirements.txt`; the recorded Colab environment and package versions are in `Hybrid_Recommendation_Data/Final_Rental_System/Documentation/runtime_environment.json`.
 
-Alternatively, install the main dependencies:
+## Validation and reproducibility
 
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn jupyter
-```
+The saved final-system validation reports that all recorded final user-journey checks passed, and that dataset/model integrity checks passed. These are recorded project results, not tests run by cloning this repository.
 
-### 4. Run Jupyter Notebook
+For additional detail, see:
 
-```bash
-jupyter notebook
-```
-
-Open the notebooks and execute the cells step by step, starting with data preprocessing.
-
----
-
-## 📈 Model Comparison
-
-This project implements three recommendation approaches with different recommendation strategies.
-
-| Algorithm | Recommendation Approach |
-|---|---|
-| Content-Based Filtering | Recommends properties based on property features |
-| User-Based CF | Recommends properties based on similar users |
-| Matrix Factorization | Discovers hidden user-property preference patterns |
-
-The models are compared to understand their recommendation behavior, advantages, limitations, and suitability for rental recommendations.
-
-The final model selection should be based on experimental results and appropriate evaluation metrics.
-
----
-
-## Additional Dataset Testing
-
-The project also explores testing the trained recommendation system using an additional rental dataset.
-
-This experiment investigates whether the recommendation approaches can work with rental listings from a different dataset and examines the challenges of adapting new data to an existing recommendation system.
-
-Differences in dataset features, text representation, and numerical preprocessing must be considered when testing on new data.
-
----
-
-## Expected Outcomes
-
-By completing this project, the system aims to:
-
-- Generate relevant rental property recommendations.
-- Demonstrate three different machine learning recommendation techniques.
-- Understand the differences between content-based and collaborative filtering.
-- Compare recommendation performance.
-- Identify the strengths and limitations of each approach.
-
----
+- `Hybrid_Recommendation_Data/Final_Rental_System/Research_Evaluation/` for the corrected research metrics and comparisons.
+- `Hybrid_Recommendation_Data/Final_Rental_System/System_Validation/` for functional and artifact validation records.
+- `Hybrid_Recommendation_Data/Final_Rental_System/Documentation/` for configuration, runtime, and research limitations.
 
 ## Author
 
 **Thoeun Soklin**
 
-Fourth-Year Student  
-Data Science and Engineering
+Fourth-Year Student, Data Science and Engineering
 
-**Project:** Machine Learning – Rental Recommendation System
-
----
-
-## 📄 License
-
-This project was developed for academic and educational purposes as part of a fourth-year final project.
+This project was developed for academic and educational purposes as a fourth-year project.
