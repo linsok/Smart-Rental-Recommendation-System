@@ -1,0 +1,46 @@
+﻿Scenario,User Type,Requested Method,Actual Method,Fallback Used,Candidates,Returned,Keyword Applied,History Exclusion,Seen Overlap,Passed Checks,Total Checks,Execution Time (s),Validation Time (s),Failed Checks,Status
+Existing user - Auto,Existing User,Auto,Hybrid,False,99363,10,False,True,0,29,29,0.37575182799992035,0.038686672000039835,,PASS
+Existing user - CBF,Existing User,CBF,CBF,False,99363,10,False,True,0,29,29,0.36813057200015464,0.020096107999961532,,PASS
+Existing user - CF,Existing User,CF,CF,False,19854,10,False,True,0,29,29,0.0872586919999776,0.05429315299988957,,PASS
+Existing user - Hybrid,Existing User,Hybrid,Hybrid,False,99363,10,False,True,0,29,29,0.4472368980000283,0.02706384299972342,,PASS
+Existing user - Preference-Based,Existing User,Preference-Based,Preference-Based,False,99363,10,False,True,0,29,29,0.012592199000209803,0.020918853999774,,PASS
+New user - Auto,New User,Auto,Preference-Based,False,99403,10,False,False,0,29,29,0.04144960899975558,0.03470406499991441,,PASS
+New user - CBF,New User,CBF,Preference-Based,True,99403,10,False,False,0,29,29,0.05603475199995955,0.020001357000182907,,PASS
+New user - CF,New User,CF,Preference-Based,True,99403,10,False,False,0,29,29,0.08894960599991464,0.019120462000046246,,PASS
+New user - Hybrid,New User,Hybrid,Preference-Based,True,99403,10,False,False,0,29,29,0.021458769999753713,0.022252025000398135,,PASS
+New user - Preference-Based,New User,Preference-Based,Preference-Based,False,99403,10,False,False,0,29,29,0.02578803300002619,0.016417428999830008,,PASS
+Complete Dallas preferences - CBF,Existing User,CBF,CBF,False,162,10,True,True,0,29,29,0.4368231299999934,0.027644975999919552,,PASS
+Complete Dallas preferences - CF,Existing User,CF,CF,False,36,10,True,True,0,29,29,0.050110615999983565,0.03465671999992992,,PASS
+Complete Dallas preferences - Hybrid,Existing User,Hybrid,Hybrid,False,162,10,True,True,0,29,29,0.41364781799984485,0.07680752099986421,,PASS
+Complete Dallas preferences - Preference-Based,Existing User,Preference-Based,Preference-Based,False,162,10,True,True,0,29,29,0.04038567699990381,0.02709887700029867,,PASS
+Different existing user,Existing User,Auto,Hybrid,False,99363,10,False,True,0,29,29,0.24950238400015223,0.018679289999909088,,PASS
+Existing user without positive history,Existing User,Auto,Hybrid,False,99363,10,False,True,0,29,29,0.3429818900003738,0.04879643999993277,,PASS
+Existing user location constraint,Existing User,Hybrid,Hybrid,False,2823,10,False,True,0,29,29,0.25848993699992207,0.036561953999807884,,PASS
+Existing user budget constraint,Existing User,Hybrid,Hybrid,False,59824,10,False,True,0,29,29,0.27753430700022363,0.02665375700007644,,PASS
+Existing user pet constraint,Existing User,Hybrid,Hybrid,False,37049,10,False,True,0,29,29,0.2043164740002794,0.01828761000024315,,PASS
+Existing user studio apartment,Existing User,Hybrid,Hybrid,False,661,10,False,True,0,29,29,0.24425183499988634,0.054876852999768744,,PASS
+Complete new-user preferences,New User,Auto,Preference-Based,False,162,10,True,False,0,29,29,0.07893770200007566,0.07742672399990624,,PASS
+New-user location constraint,New User,Auto,Preference-Based,False,2824,10,False,False,0,29,29,0.03877560499995525,0.026267160999850603,,PASS
+New-user budget range,New User,Auto,Preference-Based,False,59849,10,False,False,0,29,29,0.05231110000022454,0.03300203500020871,,PASS
+New-user studio apartment,New User,Auto,Preference-Based,False,661,10,False,False,0,29,29,0.027615608999894903,0.016813845000342553,,PASS
+New-user pet constraint,New User,Auto,Preference-Based,False,38903,10,False,False,0,29,29,0.017817834000197763,0.014868115999888687,,PASS
+New-user bathroom and size constraints,New User,Auto,Preference-Based,False,32840,10,False,False,0,29,29,0.021270770000228367,0.016072047000307066,,PASS
+New-user recognized keywords,New User,Auto,Preference-Based,False,99403,10,True,False,0,29,29,1.4346406820000084,0.02943016200015336,,PASS
+New-user unknown keywords,New User,Auto,Preference-Based,False,99403,10,False,False,0,29,29,0.02438989299980676,0.02602000600018073,,PASS
+Existing user recognized keywords,Existing User,Hybrid,Hybrid,False,99363,10,True,True,0,29,29,1.4816629080000894,0.04894999699990876,,PASS
+Existing user unknown keywords,Existing User,Hybrid,Hybrid,False,99363,10,False,True,0,29,29,0.35217434600008346,0.08407885299993723,,PASS
+Disabled historical keyword adjustment,Existing User,Hybrid,Hybrid,False,99363,10,False,True,0,29,29,0.4049253960001806,0.05031252199978553,,PASS
+Disabled historical exclusion,Existing User,Hybrid,Hybrid,False,99403,10,False,False,2,29,29,0.3707618809999076,0.04244690800032913,,PASS
+Existing user Top 5,Existing User,Auto,Hybrid,False,99363,5,False,True,0,29,29,0.3974184150001747,0.052796881000176654,,PASS
+New user Top 5,New User,Auto,Preference-Based,False,99403,5,False,False,0,29,29,0.03974461600000723,0.03155053599994062,,PASS
+Existing user Top 20,Existing User,Auto,Hybrid,False,99363,20,False,True,0,29,29,0.437948829999641,0.050253494000116916,,PASS
+New user Top 20,New User,Auto,Preference-Based,False,99403,20,False,False,0,29,29,0.036991104000208,0.0343793810002353,,PASS
+Anonymous user,New User,Auto,Preference-Based,False,99403,10,False,False,0,29,29,0.03759641099986766,0.03874519999999393,,PASS
+Empty user ID,New User,Auto,Preference-Based,False,99403,10,False,False,0,29,29,0.03783721100035109,0.035980744999960734,,PASS
+Existing user impossible budget,Existing User,Hybrid,Hybrid,False,0,0,False,True,0,29,29,0.41010818699987794,0.05344242499995744,,PASS
+New user impossible budget,New User,Auto,Preference-Based,False,0,0,False,False,0,29,29,0.04954736800027604,0.04293237199999567,,PASS
+Existing user impossible property size,Existing User,CF,CF,False,0,0,False,True,0,29,29,0.05538366100017811,0.030632424000032188,,PASS
+New user impossible property size,New User,Auto,Preference-Based,False,0,0,False,False,0,29,29,0.04718838799999503,0.025270123000154854,,PASS
+New user requesting unavailable Hybrid with preferences,New User,Hybrid,Preference-Based,True,162,10,True,False,0,29,29,0.0748592700001609,0.05316280999977607,,PASS
+Case-insensitive method selection,Existing User,Hybrid,Hybrid,False,99363,10,False,True,0,29,29,0.3777880319998985,0.0390977050001311,,PASS
+Preference keywords retained when adjustment disabled,New User,Auto,Preference-Based,False,99403,10,True,False,0,29,29,1.9361034739999923,0.01785996199987494,,PASS

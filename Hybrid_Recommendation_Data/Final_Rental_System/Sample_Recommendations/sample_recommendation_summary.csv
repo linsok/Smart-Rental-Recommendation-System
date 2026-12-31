@@ -1,0 +1,12 @@
+﻿Scenario,User Type,Method,Candidates,Returned,Fallback Used,Keyword Applied,Execution Time (s),Status
+existing_user_cbf,Existing User,CBF,99363,10,False,False,0.4924967930001003,Success
+existing_user_cf,Existing User,CF,19854,10,False,False,0.07740288600052736,Success
+existing_user_hybrid,Existing User,Hybrid,99363,10,False,False,0.5265770550004163,Success
+existing_user_hybrid_with_preferences,Existing User,Hybrid,162,10,False,True,0.42912694299957366,Success
+existing_user_full_history_fallback,Existing User,Hybrid,99363,10,False,False,0.5047092469994823,Success
+existing_user_preference_based,Existing User,Preference-Based,162,10,False,True,0.10027388199978304,Success
+new_user_complete_preferences,New User,Preference-Based,162,10,False,True,0.2390782610000315,Success
+new_user_keyword_recommendation,New User,Preference-Based,99403,10,False,True,1.8183889689998978,Success
+new_user_location_recommendation,New User,Preference-Based,2824,10,False,False,0.027474227999846335,Success
+anonymous_catalog_fallback,New User,Preference-Based,99403,10,False,False,0.03401719100020273,Success
+new_user_unavailable_hybrid_fallback,New User,Preference-Based,162,10,True,True,0.04155985400029749,Success

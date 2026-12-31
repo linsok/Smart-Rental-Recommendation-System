@@ -1,0 +1,32 @@
+{
+    "Sample Name": "new_user_unavailable_hybrid_fallback",
+    "User ID": "NEW_DEMO_USER",
+    "User Type": "New User",
+    "Requested Method": "Hybrid",
+    "Actual Method": "Preference-Based",
+    "Cold Start": true,
+    "Cold Start Strategy": "Preference-Based Ranking",
+    "Fallback Used": true,
+    "Preference Source": "Explicit User Preferences",
+    "Preferences": {
+        "state": "TX",
+        "city": "Dallas",
+        "min_price": 500.0,
+        "max_price": 1500.0,
+        "bedrooms": 2,
+        "min_bathrooms": 1.5,
+        "min_square_feet": 800,
+        "pet_preference": "Cats allowed",
+        "keywords": "parking swimming pool",
+        "top_k": 10
+    },
+    "Candidate Count": 162,
+    "Returned Recommendations": 10,
+    "Keyword Applied": true,
+    "CF Used": false,
+    "Warnings": [
+        "Hybrid is unavailable for this user. Preference-Based Recommendation is used instead."
+    ],
+    "Execution Time": 0.04155985400029749,
+    "Status": "Success"
+}

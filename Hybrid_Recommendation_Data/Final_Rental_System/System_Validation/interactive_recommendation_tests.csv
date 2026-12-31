@@ -1,0 +1,36 @@
+﻿Scenario,User Type,Method,Candidates,Returned,Seen Overlap,Passed Checks,Total Checks,Engine Time (s),Pipeline Test Time (s),Failed Checks,Status
+Existing user - Auto,Existing User,Hybrid,99363,10,0,20,20,0.38743154700023297,0.6719300660001863,,PASS
+Existing user - CBF,Existing User,CBF,99363,10,0,20,20,0.24912273200015989,0.4982679710001321,,PASS
+Existing user - CF,Existing User,CF,19854,10,0,20,20,0.03647701599993525,0.8257538429998021,,PASS
+Existing user - Hybrid,Existing User,Hybrid,99363,10,0,20,20,0.25535343399997146,0.7054250020000836,,PASS
+Existing user - Preference-Based,Existing User,Preference-Based,99363,10,0,20,20,0.07675912700005938,0.8335026400000061,,PASS
+Different existing user,Existing User,Hybrid,99363,10,0,20,20,0.6991409790002763,0.9621489510000174,,PASS
+Full-history fallback user,Existing User,Hybrid,99363,10,0,20,20,0.4430423669996344,0.6558614750001652,,PASS
+Complete Dallas preferences - CBF,Existing User,CBF,162,10,0,20,20,0.2929256950001218,0.6382855410001866,,PASS
+Complete Dallas preferences - CF,Existing User,CF,36,10,0,20,20,0.10916190999978426,0.431324549999772,,PASS
+Complete Dallas preferences - Hybrid,Existing User,Hybrid,162,10,0,20,20,0.5143823660000635,0.9741027350000877,,PASS
+Complete Dallas preferences - Preference-Based,Existing User,Preference-Based,162,10,0,20,20,0.07945477300017956,0.4725337129998479,,PASS
+New user automatic recommendation,New User,Preference-Based,99403,10,0,20,20,0.04884429000003365,0.4034456310000678,,PASS
+Anonymous user,New User,Preference-Based,99403,10,0,20,20,0.08701083999994808,0.3781713450002826,,PASS
+New user explicit Preference-Based,New User,Preference-Based,99403,10,0,20,20,0.044603037999877415,0.36841760900006193,,PASS
+New user - Complete Dallas preferences,New User,Preference-Based,162,10,0,20,20,0.07424295500004519,0.3716695460002484,,PASS
+New user - Texas properties,New User,Preference-Based,11250,10,0,20,20,0.03930033100004948,0.34315227700017203,,PASS
+New user - Dallas properties,New User,Preference-Based,2824,10,0,20,20,0.049614309999924444,0.38352242600012687,,PASS
+New user - Budget range,New User,Preference-Based,59849,10,0,20,20,0.05230937099986477,0.3658945060001315,,PASS
+New user - Studio apartment,New User,Preference-Based,661,10,0,20,20,0.04253717700021298,0.34472050700014734,,PASS
+New user - Two bedrooms,New User,Preference-Based,46050,10,0,20,20,0.053167346000009275,0.4041706839998369,,PASS
+New user - Minimum bathrooms,New User,Preference-Based,39914,10,0,20,20,0.042279134999716916,0.34314888000017163,,PASS
+New user - Minimum property size,New User,Preference-Based,39325,10,0,20,20,0.047896191000290855,0.3828267520002555,,PASS
+New user - Cats allowed,New User,Preference-Based,38903,10,0,20,20,0.05906217099982314,0.3387204400000883,,PASS
+New user - Recognized keywords,New User,Preference-Based,99403,10,0,20,20,2.679034659000081,2.9649317180001162,,PASS
+New user - Unknown vocabulary,New User,Preference-Based,99403,10,0,20,20,0.04469209699982457,0.35397447700006524,,PASS
+Existing user Top 5,Existing User,Hybrid,99363,5,0,20,20,0.5230410750000374,0.8319005160001325,,PASS
+New user Top 5,New User,Preference-Based,99403,5,0,20,20,0.03095640799983812,0.27072470399980375,,PASS
+Existing user Top 20,Existing User,Hybrid,99363,20,0,20,20,0.480282064000221,0.7866884300001402,,PASS
+New user Top 20,New User,Preference-Based,99403,20,0,20,20,0.03668037500028731,0.28915659200038135,,PASS
+Historical exclusion disabled,Existing User,Hybrid,99403,10,2,20,20,0.4012613509999028,0.6416037860003598,,PASS
+Historical keyword adjustment enabled,Existing User,Hybrid,99363,10,0,20,20,0.8736595279997346,1.0946147409999867,,PASS
+Historical keyword adjustment disabled,Existing User,Hybrid,99363,10,0,20,20,0.3305791490001866,0.6300615700001799,,PASS
+Existing user impossible budget,Existing User,Hybrid,0,0,0,20,20,0.29589739899984124,0.4925712790000034,,PASS
+New user impossible budget,New User,Preference-Based,0,0,0,20,20,0.02870228199981284,0.20708520300013333,,PASS
+New user impossible property size,New User,Preference-Based,0,0,0,20,20,0.017734099999870523,0.26753202600002624,,PASS

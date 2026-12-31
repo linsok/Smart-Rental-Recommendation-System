@@ -1,0 +1,26 @@
+﻿Scenario,Strategy,Candidates,Returned,Requested Top-K,Personalized,Keyword Applied,CF Used,Passed Checks,Total Checks,Execution Time (s),Failed Checks,Status
+Complete Dallas preferences,Preference-Based Ranking,162,10,10,True,True,False,21,21,0.07171713000025193,,PASS
+Anonymous user,General Catalog Fallback,99403,10,10,False,False,False,21,21,0.03873088299997107,,PASS
+Empty user ID,General Catalog Fallback,99403,10,10,False,False,False,21,21,0.04065887099977772,,PASS
+New user without preferences,General Catalog Fallback,99403,10,10,False,False,False,21,21,0.029448875000070984,,PASS
+Texas rental properties,Constraint-Based Recommendation,11250,10,10,True,False,False,21,21,0.05651936399999613,,PASS
+Dallas rental properties,Constraint-Based Recommendation,2824,10,10,True,False,False,21,21,0.04390184499970928,,PASS
+Budget range,Preference-Based Ranking,59849,10,10,True,False,False,21,21,0.13905955900008848,,PASS
+Maximum budget only,Preference-Based Ranking,60339,10,10,True,False,False,21,21,0.1664572669997142,,PASS
+Minimum budget only,Constraint-Based Recommendation,75607,10,10,True,False,False,21,21,0.10600197000030676,,PASS
+Fixed rental price,Constraint-Based Recommendation,514,10,10,True,False,False,21,21,0.12563621899971622,,PASS
+Studio apartments,Constraint-Based Recommendation,661,10,10,True,False,False,21,21,0.08520134900027188,,PASS
+Two-bedroom apartments,Constraint-Based Recommendation,46050,10,10,True,False,False,21,21,0.10722881899982895,,PASS
+Minimum bathrooms,Constraint-Based Recommendation,39914,10,10,True,False,False,21,21,0.050349452999853384,,PASS
+Minimum property size,Constraint-Based Recommendation,39325,10,10,True,False,False,21,21,0.10630058800006736,,PASS
+Cats allowed,Constraint-Based Recommendation,38903,10,10,True,False,False,21,21,0.02858789899983094,,PASS
+Dogs allowed,Constraint-Based Recommendation,37190,10,10,True,False,False,21,21,0.024514179000107106,,PASS
+Cats and dogs allowed,Constraint-Based Recommendation,37063,10,10,True,False,False,21,21,0.02495565599974725,,PASS
+Recognized keywords only,Keyword-Based Ranking,99403,10,10,True,True,False,21,21,3.1936029590001453,,PASS
+Unknown vocabulary,General Catalog Fallback,99403,10,10,False,False,False,21,21,0.031916578999698686,,PASS
+Location and recognized keywords,Preference-Based Ranking,2824,10,10,True,True,False,21,21,0.11738224800001262,,PASS
+Location and unknown keywords,Constraint-Based Recommendation,11250,10,10,True,False,False,21,21,0.03860316200007219,,PASS
+Top 5 recommendations,General Catalog Fallback,99403,5,5,False,False,False,21,21,0.030512568000176543,,PASS
+Top 20 recommendations,General Catalog Fallback,99403,20,20,False,False,False,21,21,0.041117632999885245,,PASS
+Impossible budget,Preference-Based Ranking,0,0,10,True,False,False,21,21,0.025313961999927415,,PASS
+Impossible property size,Constraint-Based Recommendation,0,0,10,True,False,False,21,21,0.02416523400006554,,PASS

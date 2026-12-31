@@ -1,0 +1,11 @@
+﻿Test,Status
+All five result tabs available,PASS
+Result tab selection supported,PASS
+Optional result tabs respected,PASS
+Detailed score visibility respected,PASS
+Property selection updates detail display,PASS
+Property selector contains all recommendations,PASS
+Original recommendation table unchanged,PASS
+Original ranking scores preserved,PASS
+Property explanations available,PASS
+Empty recommendation presentation supported,PASS

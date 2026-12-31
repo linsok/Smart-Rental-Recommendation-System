@@ -1,0 +1,17 @@
+﻿Test,Status
+Reset button callback,PASS
+Sample preference button callback,PASS
+Actual recommendation button execution,PASS
+Enhanced recommendation output stored,PASS
+Buttons restored after success,PASS
+Invalid numeric input handled by button,PASS
+Invalid budget range handled,PASS
+Existing ID rejected in new-user mode,PASS
+Successful recommendation after validation error,PASS
+Empty-result button execution,PASS
+Overlapping button execution prevented,PASS
+Loading state and button restoration,PASS
+Dynamic Texas city options,PASS
+City selection reset correctly,PASS
+New-user method restrictions,PASS
+Reset clears previous recommendation state,PASS

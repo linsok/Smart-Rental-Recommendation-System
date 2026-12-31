@@ -1,0 +1,665 @@
+{
+    "System Name": "Rental Recommendation System",
+    "Creation Time (UTC)": "2026-11-28T19:53:21.329671+00:00",
+    "Payload Artifacts": 71,
+    "Verified Payload Artifacts": 71,
+    "Failed Payload Artifacts": 0,
+    "Payload Size (bytes)": 2773699,
+    "Payload Size (MB)": 2.6452,
+    "Files Listed": 73,
+    "Files": [
+        {
+            "File Name": "system_component_validation.csv",
+            "Relative Path": "System_Validation/system_component_validation.csv",
+            "Category": "validation",
+            "Description": "Final system component readiness",
+            "Rows": 21.0,
+            "File Size (bytes)": 742,
+            "SHA-256": "24e9babb58b7b438e428252e3d056947360dc144c0fe48f8f5fdfa1f5fc74125"
+        },
+        {
+            "File Name": "consolidated_functional_tests.csv",
+            "Relative Path": "System_Validation/consolidated_functional_tests.csv",
+            "Category": "validation",
+            "Description": "Consolidated selected previous test suites",
+            "Rows": 15.0,
+            "File Size (bytes)": 763,
+            "SHA-256": "5f706ab8b64c41fa784bf93d04254ccdecb36e65d22fb222b35ad8b39419fd23"
+        },
+        {
+            "File Name": "dataset_model_integrity.csv",
+            "Relative Path": "System_Validation/dataset_model_integrity.csv",
+            "Category": "validation",
+            "Description": "Dataset and trained model integrity checks",
+            "Rows": 20.0,
+            "File Size (bytes)": 843,
+            "SHA-256": "117b20081b152cf722b2d68213905dae63dc5b58fe41cff0b604114c4602126d"
+        },
+        {
+            "File Name": "final_user_journey_tests.csv",
+            "Relative Path": "System_Validation/final_user_journey_tests.csv",
+            "Category": "validation",
+            "Description": "Representative end-to-end user journey tests",
+            "Rows": 12.0,
+            "File Size (bytes)": 1557,
+            "SHA-256": "e400ec912bdc177406aa246e0639b73eb3070a514288ee3793f8c89e81cbe7b0"
+        },
+        {
+            "File Name": "final_system_readiness.csv",
+            "Relative Path": "System_Validation/final_system_readiness.csv",
+            "Category": "validation",
+            "Description": "Final system readiness checks",
+            "Rows": 18.0,
+            "File Size (bytes)": 782,
+            "SHA-256": "0efaaab46f0d844a9e942715d128614f0cf550c08a777aa5e8995b6ac4172171"
+        },
+        {
+            "File Name": "final_system_performance.csv",
+            "Relative Path": "System_Validation/final_system_performance.csv",
+            "Category": "validation",
+            "Description": "Final execution performance by method",
+            "Rows": 5.0,
+            "File Size (bytes)": 642,
+            "SHA-256": "9197deb4b79e9f813dc18729b468054f87cd705da3cad462cd5785694a8f8e06"
+        },
+        {
+            "File Name": "final_system_timing_summary.csv",
+            "Relative Path": "System_Validation/final_system_timing_summary.csv",
+            "Category": "validation",
+            "Description": "Final recommendation execution timing",
+            "Rows": 5.0,
+            "File Size (bytes)": 315,
+            "SHA-256": "916be515d9f4524e1a1e55a50c83b46ea87cf6d89e31d25e0fcbac9de3460578"
+        },
+        {
+            "File Name": "interactive_recommendation_tests.csv",
+            "Relative Path": "System_Validation/interactive_recommendation_tests.csv",
+            "Category": "validation",
+            "Description": "Interactive recommendation scenario tests",
+            "Rows": 35.0,
+            "File Size (bytes)": 4115,
+            "SHA-256": "9a82f8960e099cbdb9c47a333c6a3880374d769feb171e20e71b5adb87247ee3"
+        },
+        {
+            "File Name": "interactive_presentation_tests.csv",
+            "Relative Path": "System_Validation/interactive_presentation_tests.csv",
+            "Category": "validation",
+            "Description": "Interactive result presentation tests",
+            "Rows": 10.0,
+            "File Size (bytes)": 433,
+            "SHA-256": "a9f9527d85f6995ee56e8f98abaadfbe34464d3642765f2d8e3abb799190e57b"
+        },
+        {
+            "File Name": "interactive_button_tests.csv",
+            "Relative Path": "System_Validation/interactive_button_tests.csv",
+            "Category": "validation",
+            "Description": "Action buttons and error handling tests",
+            "Rows": 16.0,
+            "File Size (bytes)": 651,
+            "SHA-256": "c4b27c89a2e1acecfb0af492f74d4190af98da8928399985f8056b20021e017c"
+        },
+        {
+            "File Name": "interactive_export_tests.csv",
+            "Relative Path": "System_Validation/interactive_export_tests.csv",
+            "Category": "validation",
+            "Description": "CSV export integrity tests",
+            "Rows": 5.0,
+            "File Size (bytes)": 323,
+            "SHA-256": "7474865105726ec2b755ceb96923a5c53da7bfd292137969b78567ff7ef7511d"
+        },
+        {
+            "File Name": "interactive_test_summary.csv",
+            "Relative Path": "System_Validation/interactive_test_summary.csv",
+            "Category": "validation",
+            "Description": "Consolidated interactive interface tests",
+            "Rows": 4.0,
+            "File Size (bytes)": 120,
+            "SHA-256": "9c20609e99e6c7bf196cd465d823c0531f9ff2ea922930e24c314fb52d0667ce"
+        },
+        {
+            "File Name": "unified_system_tests.csv",
+            "Relative Path": "System_Validation/unified_system_tests.csv",
+            "Category": "validation",
+            "Description": "Unified recommendation integration tests",
+            "Rows": 45.0,
+            "File Size (bytes)": 6406,
+            "SHA-256": "e447512b21723993c257e334b0e86fe544704b90b3c2016bee496b6e88238d85"
+        },
+        {
+            "File Name": "unified_system_performance.csv",
+            "Relative Path": "System_Validation/unified_system_performance.csv",
+            "Category": "validation",
+            "Description": "Unified recommendation performance",
+            "Rows": 5.0,
+            "File Size (bytes)": 815,
+            "SHA-256": "548fd85e6bb298d240cc80a61e7ccbad9b1f5bf6e392b336be0486317d2d2f9e"
+        },
+        {
+            "File Name": "existing_user_tests.csv",
+            "Relative Path": "System_Validation/existing_user_tests.csv",
+            "Category": "validation",
+            "Description": "Existing-user recommendation tests",
+            "Rows": 51.0,
+            "File Size (bytes)": 4632,
+            "SHA-256": "ceaa1dc90def3266b2dc65d928c17116dafbf276f4183cbafc5cc8636d06750d"
+        },
+        {
+            "File Name": "new_user_cold_start_tests.csv",
+            "Relative Path": "System_Validation/new_user_cold_start_tests.csv",
+            "Category": "validation",
+            "Description": "Comprehensive new-user recommendation tests",
+            "Rows": 25.0,
+            "File Size (bytes)": 2918,
+            "SHA-256": "10c930043f8cb44c44511c950d05f4fba3d374474df72b1914b7326c52c90884"
+        },
+        {
+            "File Name": "corrected_top_k_summary.csv",
+            "Relative Path": "Research_Evaluation/corrected_top_k_summary.csv",
+            "Category": "research",
+            "Description": "Unmodified corrected research artifact",
+            "Rows": 9.0,
+            "File Size (bytes)": 1225,
+            "SHA-256": "ac4d3655a4280ecbb9d08f48d4ce9991775e1e152ed1b08dda9bf600845046ca"
+        },
+        {
+            "File Name": "corrected_recommendation_hit_summary.csv",
+            "Relative Path": "Research_Evaluation/corrected_recommendation_hit_summary.csv",
+            "Category": "research",
+            "Description": "Unmodified corrected research artifact",
+            "Rows": 9.0,
+            "File Size (bytes)": 229,
+            "SHA-256": "273daffccf99744e9e11514de2deaa17b6165e3b1381f968fa31a9033428966b"
+        },
+        {
+            "File Name": "original_vs_corrected_top10.csv",
+            "Relative Path": "Research_Evaluation/original_vs_corrected_top10.csv",
+            "Category": "research",
+            "Description": "Unmodified corrected research artifact",
+            "Rows": 6.0,
+            "File Size (bytes)": 712,
+            "SHA-256": "d84c70360a77809d142fe3b1ed31fae710bdb47ab8b1c1cd2028edea78a3e359"
+        },
+        {
+            "File Name": "final_research_summary.csv",
+            "Relative Path": "Research_Evaluation/final_research_summary.csv",
+            "Category": "research",
+            "Description": "Unmodified corrected research artifact",
+            "Rows": 3.0,
+            "File Size (bytes)": 456,
+            "SHA-256": "95b0c7d59fe2d34bb76654c2f0ecd3b53c73d54708a8dc81242eac135f21bfa6"
+        },
+        {
+            "File Name": "corrected_mf_training_history.csv",
+            "Relative Path": "Research_Evaluation/corrected_mf_training_history.csv",
+            "Category": "research",
+            "Description": "Unmodified corrected research artifact",
+            "Rows": 30.0,
+            "File Size (bytes)": 676,
+            "SHA-256": "0508ee15c9440a3ad78c9c1e392c389340f5cc93e2f6e1d03e3c33c7d53edc39"
+        },
+        {
+            "File Name": "corrected_recommendation_timing.csv",
+            "Relative Path": "Research_Evaluation/corrected_recommendation_timing.csv",
+            "Category": "research",
+            "Description": "Unmodified corrected research artifact",
+            "Rows": 14403.0,
+            "File Size (bytes)": 750406,
+            "SHA-256": "dcbcbeeac75cda81e88186e38678e9a678463bbd6bd87acadfa8d99a7de3479b"
+        },
+        {
+            "File Name": "matrix_factorization_test_metrics.json",
+            "Relative Path": "Research_Evaluation/matrix_factorization_test_metrics.json",
+            "Category": "research",
+            "Description": "Actual stored Matrix Factorization evaluation metrics",
+            "Rows": null,
+            "File Size (bytes)": 180,
+            "SHA-256": "2d4016cd5ff381e085c529b722e7d9dda9a3c3a895861d9d95b480f19078c9ac"
+        },
+        {
+            "File Name": "research_evaluation_scope.json",
+            "Relative Path": "Research_Evaluation/research_evaluation_scope.json",
+            "Category": "research",
+            "Description": "Research evaluation dataset and experimental scope",
+            "Rows": null,
+            "File Size (bytes)": 507,
+            "SHA-256": "dadc92031bc0893d9c9ff857ae321c38b844a36e4babccfc3f352702d396b0a4"
+        },
+        {
+            "File Name": "existing_user_cbf.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_cbf.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: existing_user_cbf",
+            "Rows": 10.0,
+            "File Size (bytes)": 5050,
+            "SHA-256": "92a984891a5c9076f83fe1658a4ae003c00d5cc4905c4efab1c5df27d662f7d4"
+        },
+        {
+            "File Name": "existing_user_cbf_filters.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_cbf_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: existing_user_cbf",
+            "Rows": 2.0,
+            "File Size (bytes)": 117,
+            "SHA-256": "2e5c3c797a7af44bb04f5509768d053c7f5c0ed6f6a84c82d825ba58cb93497e"
+        },
+        {
+            "File Name": "existing_user_cbf_metadata.json",
+            "Relative Path": "Sample_Recommendations/existing_user_cbf_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: existing_user_cbf",
+            "Rows": null,
+            "File Size (bytes)": 799,
+            "SHA-256": "833901dc22b01bbbfd9252848b6190d2424f5bb2a0cb0c45bf7e68a071887f4b"
+        },
+        {
+            "File Name": "existing_user_cf.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_cf.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: existing_user_cf",
+            "Rows": 10.0,
+            "File Size (bytes)": 5162,
+            "SHA-256": "9c9026d05a4b639fe2b23f54ab769424d3bc00fb3aad7ffe3bb7a85c9b910042"
+        },
+        {
+            "File Name": "existing_user_cf_filters.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_cf_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: existing_user_cf",
+            "Rows": 3.0,
+            "File Size (bytes)": 159,
+            "SHA-256": "5ff280a296c068fe2c4cab04a3acb87237128458b42b2d0b39b3c520f1786375"
+        },
+        {
+            "File Name": "existing_user_cf_metadata.json",
+            "Relative Path": "Sample_Recommendations/existing_user_cf_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: existing_user_cf",
+            "Rows": null,
+            "File Size (bytes)": 796,
+            "SHA-256": "cecbb9311295fadb781302238faaa4be1e2cb75c5c2c33ebc6109ec751fbd601"
+        },
+        {
+            "File Name": "existing_user_hybrid.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_hybrid.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: existing_user_hybrid",
+            "Rows": 10.0,
+            "File Size (bytes)": 6638,
+            "SHA-256": "cafbacb40c8ace546fc05e4916185686e195643d926adcaacdf37bda4d35fcc8"
+        },
+        {
+            "File Name": "existing_user_hybrid_filters.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_hybrid_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: existing_user_hybrid",
+            "Rows": 2.0,
+            "File Size (bytes)": 117,
+            "SHA-256": "2e5c3c797a7af44bb04f5509768d053c7f5c0ed6f6a84c82d825ba58cb93497e"
+        },
+        {
+            "File Name": "existing_user_hybrid_metadata.json",
+            "Relative Path": "Sample_Recommendations/existing_user_hybrid_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: existing_user_hybrid",
+            "Rows": null,
+            "File Size (bytes)": 807,
+            "SHA-256": "6b502949d5070911ee4f2e1c56b3d906ff995dbb106063f0ab85c06904424439"
+        },
+        {
+            "File Name": "existing_user_hybrid_with_preferences.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_hybrid_with_preferences.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: existing_user_hybrid_with_preferences",
+            "Rows": 10.0,
+            "File Size (bytes)": 11663,
+            "SHA-256": "eebe826a41873fb2cb5c597ba9468998a582624508384dc9c1c7ba326b05d50f"
+        },
+        {
+            "File Name": "existing_user_hybrid_with_preferences_filters.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_hybrid_with_preferences_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: existing_user_hybrid_with_preferences",
+            "Rows": 10.0,
+            "File Size (bytes)": 378,
+            "SHA-256": "eaa787962ab5418dcddd2484809f0271a4ca20653c4653fcd61b0353f195c825"
+        },
+        {
+            "File Name": "existing_user_hybrid_with_preferences_metadata.json",
+            "Relative Path": "Sample_Recommendations/existing_user_hybrid_with_preferences_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: existing_user_hybrid_with_preferences",
+            "Rows": null,
+            "File Size (bytes)": 844,
+            "SHA-256": "33da1fe8e43a53cb46c412d73400c9daca3abbfe6187ff63a43051c744b0d186"
+        },
+        {
+            "File Name": "existing_user_full_history_fallback.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_full_history_fallback.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: existing_user_full_history_fallback",
+            "Rows": 10.0,
+            "File Size (bytes)": 7789,
+            "SHA-256": "d5503053853f1c19a3913a5da945ea7059ff1342716076357c538b58eba7c7f7"
+        },
+        {
+            "File Name": "existing_user_full_history_fallback_filters.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_full_history_fallback_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: existing_user_full_history_fallback",
+            "Rows": 2.0,
+            "File Size (bytes)": 117,
+            "SHA-256": "2e5c3c797a7af44bb04f5509768d053c7f5c0ed6f6a84c82d825ba58cb93497e"
+        },
+        {
+            "File Name": "existing_user_full_history_fallback_metadata.json",
+            "Relative Path": "Sample_Recommendations/existing_user_full_history_fallback_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: existing_user_full_history_fallback",
+            "Rows": null,
+            "File Size (bytes)": 825,
+            "SHA-256": "fdccd949ef7c098353e1dadec0db6ae516403066f07dbf1146c59b11f0f2736b"
+        },
+        {
+            "File Name": "existing_user_preference_based.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_preference_based.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: existing_user_preference_based",
+            "Rows": 10.0,
+            "File Size (bytes)": 10057,
+            "SHA-256": "b069fe12e7080f485e0ad7f480ff4a858e6156a3840ecd3832f480ba5f98911f"
+        },
+        {
+            "File Name": "existing_user_preference_based_filters.csv",
+            "Relative Path": "Sample_Recommendations/existing_user_preference_based_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: existing_user_preference_based",
+            "Rows": 10.0,
+            "File Size (bytes)": 378,
+            "SHA-256": "eaa787962ab5418dcddd2484809f0271a4ca20653c4653fcd61b0353f195c825"
+        },
+        {
+            "File Name": "existing_user_preference_based_metadata.json",
+            "Relative Path": "Sample_Recommendations/existing_user_preference_based_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: existing_user_preference_based",
+            "Rows": null,
+            "File Size (bytes)": 867,
+            "SHA-256": "fb1a5eb2ead8d1304e1927a7721ac30e970989e2e3ec700c355d9e926f39db0b"
+        },
+        {
+            "File Name": "new_user_complete_preferences.csv",
+            "Relative Path": "Sample_Recommendations/new_user_complete_preferences.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: new_user_complete_preferences",
+            "Rows": 10.0,
+            "File Size (bytes)": 10227,
+            "SHA-256": "888efa283890ddde6f65c49a8d912c430e6e65e8c1abf9ffbadc19f4144a1454"
+        },
+        {
+            "File Name": "new_user_complete_preferences_filters.csv",
+            "Relative Path": "Sample_Recommendations/new_user_complete_preferences_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: new_user_complete_preferences",
+            "Rows": 9.0,
+            "File Size (bytes)": 327,
+            "SHA-256": "b58caa9066fd083af56ead7cbbc1666e05d7bb6e85ae7bffe7e2a5757fc7bd12"
+        },
+        {
+            "File Name": "new_user_complete_preferences_metadata.json",
+            "Relative Path": "Sample_Recommendations/new_user_complete_preferences_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: new_user_complete_preferences",
+            "Rows": null,
+            "File Size (bytes)": 877,
+            "SHA-256": "fee0d6025b78ce518ccded165bfc7831eebedb5d6ffed27f8f09628977073c2a"
+        },
+        {
+            "File Name": "new_user_keyword_recommendation.csv",
+            "Relative Path": "Sample_Recommendations/new_user_keyword_recommendation.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: new_user_keyword_recommendation",
+            "Rows": 10.0,
+            "File Size (bytes)": 6245,
+            "SHA-256": "7fe7f2b2c0faeb086bdecd458d44d6a4ae430e9474df41d96a617d6150cf8dc2"
+        },
+        {
+            "File Name": "new_user_keyword_recommendation_filters.csv",
+            "Relative Path": "Sample_Recommendations/new_user_keyword_recommendation_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: new_user_keyword_recommendation",
+            "Rows": 1.0,
+            "File Size (bytes)": 61,
+            "SHA-256": "e81299e50c46744234adbe4e9eee8da5a2b78efe6822f4e93df9ccfbf5d14c1c"
+        },
+        {
+            "File Name": "new_user_keyword_recommendation_metadata.json",
+            "Relative Path": "Sample_Recommendations/new_user_keyword_recommendation_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: new_user_keyword_recommendation",
+            "Rows": null,
+            "File Size (bytes)": 866,
+            "SHA-256": "0a35f988354e2885df4634e0c925b7f04a86fd10be161d3a74df7fc2051db240"
+        },
+        {
+            "File Name": "new_user_location_recommendation.csv",
+            "Relative Path": "Sample_Recommendations/new_user_location_recommendation.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: new_user_location_recommendation",
+            "Rows": 10.0,
+            "File Size (bytes)": 4836,
+            "SHA-256": "f664d5ce2ab72976b8c3a3e22e70e259cc84363447c5167642938de1b36bf8b8"
+        },
+        {
+            "File Name": "new_user_location_recommendation_filters.csv",
+            "Relative Path": "Sample_Recommendations/new_user_location_recommendation_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: new_user_location_recommendation",
+            "Rows": 3.0,
+            "File Size (bytes)": 118,
+            "SHA-256": "e43cc04adc0e820205ffb0f7aec4473243d3963baa234a75ec87b2bc77c3f89d"
+        },
+        {
+            "File Name": "new_user_location_recommendation_metadata.json",
+            "Relative Path": "Sample_Recommendations/new_user_location_recommendation_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: new_user_location_recommendation",
+            "Rows": null,
+            "File Size (bytes)": 1100,
+            "SHA-256": "eb30799d4c611f887975ed024110c567be8d29b65f17c7d42dffe4be6ac5717d"
+        },
+        {
+            "File Name": "anonymous_catalog_fallback.csv",
+            "Relative Path": "Sample_Recommendations/anonymous_catalog_fallback.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: anonymous_catalog_fallback",
+            "Rows": 10.0,
+            "File Size (bytes)": 4264,
+            "SHA-256": "cfc2122a641456f7cdc5cb4b567fbc2ba46ad47f5514c9919f6e2e772826560f"
+        },
+        {
+            "File Name": "anonymous_catalog_fallback_filters.csv",
+            "Relative Path": "Sample_Recommendations/anonymous_catalog_fallback_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: anonymous_catalog_fallback",
+            "Rows": 1.0,
+            "File Size (bytes)": 61,
+            "SHA-256": "e81299e50c46744234adbe4e9eee8da5a2b78efe6822f4e93df9ccfbf5d14c1c"
+        },
+        {
+            "File Name": "anonymous_catalog_fallback_metadata.json",
+            "Relative Path": "Sample_Recommendations/anonymous_catalog_fallback_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: anonymous_catalog_fallback",
+            "Rows": null,
+            "File Size (bytes)": 1068,
+            "SHA-256": "d0a1a05b2c799547f4bab5e09d1fc103cfe0ad4d37a5fb0207690de9bdd1de72"
+        },
+        {
+            "File Name": "new_user_unavailable_hybrid_fallback.csv",
+            "Relative Path": "Sample_Recommendations/new_user_unavailable_hybrid_fallback.csv",
+            "Category": "recommendations",
+            "Description": "Sample recommendations: new_user_unavailable_hybrid_fallback",
+            "Rows": 10.0,
+            "File Size (bytes)": 10237,
+            "SHA-256": "24796d04fa3409f22abdd93c21edf67add203263f004119c0fada6fa323a4768"
+        },
+        {
+            "File Name": "new_user_unavailable_hybrid_fallback_filters.csv",
+            "Relative Path": "Sample_Recommendations/new_user_unavailable_hybrid_fallback_filters.csv",
+            "Category": "recommendations",
+            "Description": "Property filtering: new_user_unavailable_hybrid_fallback",
+            "Rows": 9.0,
+            "File Size (bytes)": 327,
+            "SHA-256": "b58caa9066fd083af56ead7cbbc1666e05d7bb6e85ae7bffe7e2a5757fc7bd12"
+        },
+        {
+            "File Name": "new_user_unavailable_hybrid_fallback_metadata.json",
+            "Relative Path": "Sample_Recommendations/new_user_unavailable_hybrid_fallback_metadata.json",
+            "Category": "recommendations",
+            "Description": "Recommendation metadata: new_user_unavailable_hybrid_fallback",
+            "Rows": null,
+            "File Size (bytes)": 987,
+            "SHA-256": "2e1037693098b9389c2c3357b7cf9ae3c329b4d24fe029a86de373af99a49f17"
+        },
+        {
+            "File Name": "sample_recommendation_summary.csv",
+            "Relative Path": "Sample_Recommendations/sample_recommendation_summary.csv",
+            "Category": "recommendations",
+            "Description": "Summary of representative recommendation scenarios",
+            "Rows": 11.0,
+            "File Size (bytes)": 1204,
+            "SHA-256": "5d80f5a9df9ecd455689fa065eb0734a53a2d29c7e33fcb36e1c964ab3166873"
+        },
+        {
+            "File Name": "01_consolidated_functional_testing.png",
+            "Relative Path": "Visualizations/01_consolidated_functional_testing.png",
+            "Category": "visualizations",
+            "Description": "Selected functional testing results",
+            "Rows": null,
+            "File Size (bytes)": 300792,
+            "SHA-256": "e7335905891ffdf2521497da8a84399fd5fadb18894d26d75e64bb9de49d69e4"
+        },
+        {
+            "File Name": "02_recommendation_catalog_coverage.png",
+            "Relative Path": "Visualizations/02_recommendation_catalog_coverage.png",
+            "Category": "visualizations",
+            "Description": "Supported catalog size by recommendation method",
+            "Rows": null,
+            "File Size (bytes)": 140133,
+            "SHA-256": "a9dfe8d9a94647f72c63f28a10f8a4d637384e39620ef8edbf2e9b3abd48d373"
+        },
+        {
+            "File Name": "03_system_execution_performance.png",
+            "Relative Path": "Visualizations/03_system_execution_performance.png",
+            "Category": "visualizations",
+            "Description": "Final recommendation engine execution time",
+            "Rows": null,
+            "File Size (bytes)": 150270,
+            "SHA-256": "a45f7afdc0333fa1600b278c7ef1e189f57229f9cc78843a8912a8f5123e0748"
+        },
+        {
+            "File Name": "04_interactive_interface_testing.png",
+            "Relative Path": "Visualizations/04_interactive_interface_testing.png",
+            "Category": "visualizations",
+            "Description": "Interactive interface functional test results",
+            "Rows": null,
+            "File Size (bytes)": 137412,
+            "SHA-256": "ae84e306a43fdc4f78f62f4cbc5c6ec299b47a17ae0e04c7a37db81f4a3e7b14"
+        },
+        {
+            "File Name": "05_new_user_filtering_progress.png",
+            "Relative Path": "Visualizations/05_new_user_filtering_progress.png",
+            "Category": "visualizations",
+            "Description": "Property filtering for the complete Dallas search",
+            "Rows": null,
+            "File Size (bytes)": 189392,
+            "SHA-256": "3bb4e74f6a99f0b2f040a8030b50be2d63c0d80f2e7be91a5fe794a93f5b2b6d"
+        },
+        {
+            "File Name": "06_existing_user_hybrid_recommendations.png",
+            "Relative Path": "Visualizations/06_existing_user_hybrid_recommendations.png",
+            "Category": "visualizations",
+            "Description": "Sample Hybrid ranking for existing user U0001",
+            "Rows": null,
+            "File Size (bytes)": 195775,
+            "SHA-256": "925384cf94526eb6c1329e48e556300b85dba971f7789de3488bcf53f291eeb2"
+        },
+        {
+            "File Name": "07_new_user_cold_start_recommendations.png",
+            "Relative Path": "Visualizations/07_new_user_cold_start_recommendations.png",
+            "Category": "visualizations",
+            "Description": "Sample preference-based cold-start ranking",
+            "Rows": null,
+            "File Size (bytes)": 201670,
+            "SHA-256": "ba6ba84af964358bae5d9218d4d3197aba6952356daccf0dc154079c6cfbd94c"
+        },
+        {
+            "File Name": "08_corrected_model_performance.png",
+            "Relative Path": "Visualizations/08_corrected_model_performance.png",
+            "Category": "visualizations",
+            "Description": "Unmodified corrected research performance figure",
+            "Rows": null,
+            "File Size (bytes)": 570993,
+            "SHA-256": "6f82a4996225ff2ab21ce5a01c542f85a530e9ce08accce2d87967ba90c15542"
+        },
+        {
+            "File Name": "research_limitations.csv",
+            "Relative Path": "Documentation/research_limitations.csv",
+            "Category": "documentation",
+            "Description": "Research limitations and future improvements",
+            "Rows": 11.0,
+            "File Size (bytes)": 2089,
+            "SHA-256": "e1654f27975066225ce9c097d83b6cf032144cd03ae849697f17886c6a9937bf"
+        },
+        {
+            "File Name": "runtime_environment.json",
+            "Relative Path": "Documentation/runtime_environment.json",
+            "Category": "documentation",
+            "Description": "Runtime environment and package versions",
+            "Rows": null,
+            "File Size (bytes)": 460,
+            "SHA-256": "227bd49fe358fe1a5e05df3b8d6495589733c85ce43c298da112a268d759695e"
+        },
+        {
+            "File Name": "original_model_file_inventory.csv",
+            "Relative Path": "Documentation/original_model_file_inventory.csv",
+            "Category": "documentation",
+            "Description": "Original dataset and trained model fingerprints",
+            "Rows": 8.0,
+            "File Size (bytes)": 970,
+            "SHA-256": "9185dface40ab311f180879c65fb3ab4e395858eefb6e1957b991355d6a92130"
+        },
+        {
+            "File Name": "final_application_config.json",
+            "Relative Path": "Documentation/final_application_config.json",
+            "Category": "documentation",
+            "Description": "Complete final application configuration",
+            "Rows": null,
+            "File Size (bytes)": 5201,
+            "SHA-256": "2e66e60fc3c1727b06e9ae069084eaf4d9bb5740eff44f59208666d40974d0ff"
+        },
+        {
+            "File Name": "README.md",
+            "Relative Path": "README.md",
+            "Category": "documentation",
+            "Description": "Final system overview and research documentation",
+            "Rows": null,
+            "File Size (bytes)": 2726,
+            "SHA-256": "333b37127dbff64a391de5b47be2dae65de53738672f704ecc6402c23e79772c"
+        },
+        {
+            "File Name": "final_artifact_inventory.csv",
+            "Relative Path": "final_artifact_inventory.csv",
+            "Category": "manifest_support",
+            "File Size (bytes)": 15976,
+            "SHA-256": "8fd842b8eaa658e706837154d658dd185037820dc2bef81ae32730849805d621"
+        },
+        {
+            "File Name": "final_artifact_verification.csv",
+            "Relative Path": "final_artifact_verification.csv",
+            "Category": "manifest_support",
+            "File Size (bytes)": 5768,
+            "SHA-256": "70fcdc8068ed2d7cef5f7373b4ab145cde11b8a99e8934e58c20ae6d2958fb91"
+        }
+    ]
+}

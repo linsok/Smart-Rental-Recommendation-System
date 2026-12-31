@@ -1,0 +1,21 @@
+﻿Validation Component,Status
+"Rental dataset contains 99,403 properties",PASS
+Property identifiers are unique,PASS
+Original property alignment preserved,PASS
+Text feature matrix aligned,PASS
+Location feature matrix aligned,PASS
+Numeric feature matrix aligned,PASS
+Training interaction count preserved,PASS
+Testing interaction count preserved,PASS
+Historical user count preserved,PASS
+CF-supported property count preserved,PASS
+CF latent factor dimensions preserved,PASS
+Training data fingerprint matches,PASS
+No overlapping training and testing interactions,PASS
+Training interaction pairs unique,PASS
+Testing interaction pairs unique,PASS
+Original Hybrid weights preserved,PASS
+Original CBF weights preserved,PASS
+CF neutral imputation strategy preserved,PASS
+All required model files available,PASS
+All CF model parameters are finite,PASS

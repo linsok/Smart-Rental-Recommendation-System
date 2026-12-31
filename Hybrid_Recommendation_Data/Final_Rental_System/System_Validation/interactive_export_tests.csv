@@ -1,0 +1,6 @@
+﻿Scenario,Rows,File Valid,Ranking Preserved,Scores Preserved,Predictions Preserved,Metadata Valid,Status
+Existing CBF,10,True,True,True,True,True,PASS
+Existing CF,10,True,True,True,True,True,PASS
+Existing Hybrid,10,True,True,True,True,True,PASS
+New user,10,True,True,True,True,True,PASS
+Empty export rejected,0,,,,,,PASS

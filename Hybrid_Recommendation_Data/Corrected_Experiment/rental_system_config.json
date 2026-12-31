@@ -1,0 +1,44 @@
+{
+    "project_name": "Rental Recommendation System",
+    "selected_model": "Improved Hybrid 50/50",
+    "experiment": "corrected",
+    "total_properties": 99403,
+    "total_users": 5000,
+    "cf_supported_properties": 19894,
+    "hybrid_weights": {
+        "cbf": 0.5,
+        "cf": 0.5
+    },
+    "cbf_feature_weights": {
+        "text": 0.4,
+        "location": 0.3,
+        "numeric": 0.3
+    },
+    "scoring_strategy": "neutral",
+    "score_normalization": "min-max",
+    "relevance_threshold": 4,
+    "default_top_k": 10,
+    "evaluation_top_k": [
+        5,
+        10,
+        20
+    ],
+    "exclude_seen_properties": true,
+    "evaluation_users": 4801,
+    "data_source": {
+        "interaction_type": "simulated",
+        "training_interactions": 200000,
+        "testing_interactions": 50000,
+        "split_random_seed": 2027
+    },
+    "model_files": {
+        "rental_dataset": "final_cleaned_rental_dataset.csv",
+        "cbf_models": "cbf_models.pkl",
+        "text_matrix": "text_matrix.npz",
+        "location_matrix": "location_matrix.npz",
+        "numeric_matrix": "numeric_matrix.npy",
+        "property_ids": "property_ids.npy",
+        "cf_model": "Corrected_Experiment/corrected_mf_model.pkl",
+        "training_interactions": "Corrected_Experiment/corrected_train_interactions.csv"
+    }
+}

@@ -1,0 +1,6 @@
+﻿Metric,Value
+Mean recommendation execution time (s),0.43532687216672156
+Median recommendation execution time (s),0.10999585600029604
+Minimum recommendation execution time (s),0.03559452300032717
+Maximum recommendation execution time (s),2.195683521000319
+Mean end-to-end journey test time (s),0.8190968658331409

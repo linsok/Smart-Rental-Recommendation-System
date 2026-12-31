@@ -1,0 +1,30 @@
+{
+    "Sample Name": "existing_user_cbf",
+    "User ID": "U0001",
+    "User Type": "Existing User",
+    "Requested Method": "CBF",
+    "Actual Method": "CBF",
+    "Cold Start": false,
+    "Cold Start Strategy": null,
+    "Fallback Used": false,
+    "Preference Source": "Positive History",
+    "Preferences": {
+        "state": null,
+        "city": null,
+        "min_price": null,
+        "max_price": null,
+        "bedrooms": null,
+        "min_bathrooms": null,
+        "min_square_feet": null,
+        "pet_preference": "No preference",
+        "keywords": "",
+        "top_k": 10
+    },
+    "Candidate Count": 99363,
+    "Returned Recommendations": 10,
+    "Keyword Applied": false,
+    "CF Used": false,
+    "Warnings": [],
+    "Execution Time": 0.4924967930001003,
+    "Status": "Success"
+}

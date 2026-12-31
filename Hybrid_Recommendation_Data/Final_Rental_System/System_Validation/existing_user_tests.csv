@@ -1,0 +1,52 @@
+﻿Scenario,User ID,Method,Candidates,Returned,Requested Top-K,Keyword Applied,CF Supported,Seen Overlap,Passed Checks,Total Checks,Execution Time (s),Failed Checks,Status
+Unrestricted recommendation,U0001,CBF,99363,10,10,False,3,0,20,20,0.24920230199995785,,PASS
+Different existing user,U0002,CBF,99363,10,10,False,3,0,20,20,0.27912282199986294,,PASS
+Full-history fallback user,U0482,CBF,99363,10,10,False,5,0,20,20,0.2320340070000384,,PASS
+State constraint,U0001,CBF,11246,10,10,False,3,0,20,20,0.20142590300019947,,PASS
+City constraint,U0001,CBF,2823,10,10,False,1,0,20,20,0.22840763900012462,,PASS
+Budget constraint,U0001,CBF,59824,10,10,False,3,0,20,20,0.20634504200006631,,PASS
+Studio apartment,U0001,CBF,661,10,10,False,1,0,20,20,0.18446366900025168,,PASS
+Two-bedroom apartment,U0001,CBF,46031,10,10,False,1,0,20,20,0.18780583900024794,,PASS
+Bathroom and size constraints,U0001,CBF,32827,10,10,False,2,0,20,20,0.19850455100004183,,PASS
+Pet-friendly properties,U0001,CBF,37049,10,10,False,1,0,20,20,0.24321076199976233,,PASS
+Complete rental preferences,U0001,CBF,162,10,10,True,0,0,20,20,0.19513197100013713,,PASS
+Recognized keyword search,U0001,CBF,99363,10,10,True,3,0,20,20,0.8576704530000825,,PASS
+Unknown vocabulary keywords,U0001,CBF,99363,10,10,False,3,0,20,20,0.25413585300020713,,PASS
+Top 5 recommendations,U0001,CBF,99363,5,5,False,1,0,20,20,0.228055096999924,,PASS
+Top 20 recommendations,U0001,CBF,99363,20,20,False,4,0,20,20,0.2970492340000419,,PASS
+Impossible budget constraint,U0001,CBF,0,0,10,False,0,0,20,20,0.25691130800032624,,PASS
+Impossible property size,U0001,CBF,0,0,10,False,0,0,20,20,0.47944942200001606,,PASS
+Unrestricted recommendation,U0001,CF,19854,10,10,False,10,0,20,20,0.15671266399976957,,PASS
+Different existing user,U0002,CF,19854,10,10,False,10,0,20,20,0.11412389799988887,,PASS
+Full-history fallback user,U0482,CF,19854,10,10,False,10,0,20,20,0.12169513900016682,,PASS
+State constraint,U0001,CF,2029,10,10,False,10,0,20,20,0.1323271900000691,,PASS
+City constraint,U0001,CF,543,10,10,False,10,0,20,20,0.11254310599997552,,PASS
+Budget constraint,U0001,CF,12227,10,10,False,10,0,20,20,0.1127727920002144,,PASS
+Studio apartment,U0001,CF,128,10,10,False,10,0,20,20,0.04948695599978237,,PASS
+Two-bedroom apartment,U0001,CF,9230,10,10,False,10,0,20,20,0.05874957000014547,,PASS
+Bathroom and size constraints,U0001,CF,6546,10,10,False,10,0,20,20,0.054756647999965935,,PASS
+Pet-friendly properties,U0001,CF,7386,10,10,False,10,0,20,20,0.056468107999990025,,PASS
+Complete rental preferences,U0001,CF,36,10,10,True,10,0,20,20,0.09579216600013751,,PASS
+Recognized keyword search,U0001,CF,19854,10,10,True,10,0,20,20,0.31684356999994634,,PASS
+Unknown vocabulary keywords,U0001,CF,19854,10,10,False,10,0,20,20,0.07794821000015872,,PASS
+Top 5 recommendations,U0001,CF,19854,5,5,False,5,0,20,20,0.03979411099999197,,PASS
+Top 20 recommendations,U0001,CF,19854,20,20,False,20,0,20,20,0.041207447000033426,,PASS
+Impossible budget constraint,U0001,CF,0,0,10,False,0,0,20,20,0.05424467499960883,,PASS
+Impossible property size,U0001,CF,0,0,10,False,0,0,20,20,0.051018785999985994,,PASS
+Unrestricted recommendation,U0001,Hybrid,99363,10,10,False,10,0,20,20,0.5715604020001592,,PASS
+Different existing user,U0002,Hybrid,99363,10,10,False,10,0,20,20,0.30113305499980925,,PASS
+Full-history fallback user,U0482,Hybrid,99363,10,10,False,10,0,20,20,0.35018042000001515,,PASS
+State constraint,U0001,Hybrid,11246,10,10,False,10,0,20,20,0.4363319809999666,,PASS
+City constraint,U0001,Hybrid,2823,10,10,False,10,0,20,20,0.4497550780001802,,PASS
+Budget constraint,U0001,Hybrid,59824,10,10,False,10,0,20,20,0.3058030840002175,,PASS
+Studio apartment,U0001,Hybrid,661,10,10,False,1,0,20,20,0.23172022399967318,,PASS
+Two-bedroom apartment,U0001,Hybrid,46031,10,10,False,10,0,20,20,0.27326369599995814,,PASS
+Bathroom and size constraints,U0001,Hybrid,32827,10,10,False,6,0,20,20,0.23869873500007088,,PASS
+Pet-friendly properties,U0001,Hybrid,37049,10,10,False,10,0,20,20,0.2486125240002366,,PASS
+Complete rental preferences,U0001,Hybrid,162,10,10,True,6,0,20,20,0.3048440870002196,,PASS
+Recognized keyword search,U0001,Hybrid,99363,10,10,True,10,0,20,20,0.8030437699999311,,PASS
+Unknown vocabulary keywords,U0001,Hybrid,99363,10,10,False,10,0,20,20,0.23995946900004128,,PASS
+Top 5 recommendations,U0001,Hybrid,99363,5,5,False,5,0,20,20,0.2524713510001675,,PASS
+Top 20 recommendations,U0001,Hybrid,99363,20,20,False,20,0,20,20,0.25071683699979985,,PASS
+Impossible budget constraint,U0001,Hybrid,0,0,10,False,0,0,20,20,0.2171375769999031,,PASS
+Impossible property size,U0001,Hybrid,0,0,10,False,0,0,20,20,0.22686710200014204,,PASS

@@ -1,0 +1,13 @@
+﻿Scenario,User Type,Method,Candidates,Returned,Seen Overlap,Passed Checks,Total Checks,Recommendation Time (s),Journey Test Time (s),Failed Checks,Status
+Existing user automatic Hybrid,Existing User,Hybrid,99363,10,0,17,17,0.9470885089995136,1.424333318999743,,PASS
+Existing user Content-Based Filtering,Existing User,CBF,99363,10,0,17,17,0.4936578750002809,0.882870014999753,,PASS
+Existing user Collaborative Filtering,Existing User,CF,19854,10,0,17,17,0.12061412700040819,0.6262807960001737,,PASS
+Existing user explicit preferences,Existing User,Preference-Based,162,10,0,17,17,0.07960246699985873,0.40997371999947063,,PASS
+Existing user full-history fallback,Existing User,Hybrid,99363,10,0,17,17,0.6451143510003021,1.0146042219994342,,PASS
+New user complete Dallas preferences,New User,Preference-Based,162,10,0,17,17,0.0993775850001839,0.48059280599954946,,PASS
+New user keyword-only recommendation,New User,Preference-Based,99403,10,0,17,17,2.195683521000319,2.6577762019996953,,PASS
+New user requesting unavailable Hybrid,New User,Preference-Based,162,10,0,17,17,0.0489401260001614,0.4472323119998691,,PASS
+Anonymous catalog fallback,New User,Preference-Based,99403,10,0,17,17,0.03658951999932469,0.34260374099994806,,PASS
+New user studio apartment,New User,Preference-Based,661,10,0,17,17,0.05343923899999936,0.3713177959998575,,PASS
+Existing user Top 20,Existing User,Hybrid,99363,20,0,17,17,0.46822062299997924,0.8869078930001706,,PASS
+Impossible rental budget,New User,Preference-Based,0,0,0,17,17,0.03559452300032717,0.28466956800002663,,PASS

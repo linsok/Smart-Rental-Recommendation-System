@@ -1,0 +1,18 @@
+{
+    "Rental Properties": 99403,
+    "Historical Users": 5000,
+    "Training Interactions": 200000,
+    "Testing Interactions": 50000,
+    "Relevant Testing Interactions": 17285,
+    "Eligible Ranking Evaluation Users": 4801,
+    "Relevance Threshold": 4,
+    "Evaluated Top-K Values": [
+        5,
+        10,
+        20
+    ],
+    "Training Testing Pair Overlap": 0,
+    "Interaction Data Type": "Simulated",
+    "Experiment": "Corrected Experiment",
+    "Independent Untouched Final Evaluation": false
+}

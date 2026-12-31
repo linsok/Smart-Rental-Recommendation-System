@@ -1,0 +1,10 @@
+﻿Filter,Before,After,Removed
+Initial Catalog,99403,99403,0
+State: TX,99403,11250,88153
+City: Dallas,11250,2824,8426
+Minimum price: $500.00,2824,2824,0
+"Maximum price: $1,500.00",2824,2006,818
+Bedrooms: 2,2006,644,1362
+Minimum bathrooms: 1.5,644,432,212
+Minimum size: 800 sq ft,432,414,18
+Pet policy: Cats allowed,414,162,252

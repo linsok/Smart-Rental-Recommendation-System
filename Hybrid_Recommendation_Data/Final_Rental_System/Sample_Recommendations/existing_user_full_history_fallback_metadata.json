@@ -1,0 +1,30 @@
+{
+    "Sample Name": "existing_user_full_history_fallback",
+    "User ID": "U0482",
+    "User Type": "Existing User",
+    "Requested Method": "Auto",
+    "Actual Method": "Hybrid",
+    "Cold Start": false,
+    "Cold Start Strategy": null,
+    "Fallback Used": false,
+    "Preference Source": "Full History Fallback",
+    "Preferences": {
+        "state": null,
+        "city": null,
+        "min_price": null,
+        "max_price": null,
+        "bedrooms": null,
+        "min_bathrooms": null,
+        "min_square_feet": null,
+        "pet_preference": "No preference",
+        "keywords": "",
+        "top_k": 10
+    },
+    "Candidate Count": 99363,
+    "Returned Recommendations": 10,
+    "Keyword Applied": false,
+    "CF Used": true,
+    "Warnings": [],
+    "Execution Time": 0.5047092469994823,
+    "Status": "Success"
+}

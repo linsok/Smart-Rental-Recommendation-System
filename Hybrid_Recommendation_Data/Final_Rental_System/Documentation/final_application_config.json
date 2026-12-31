@@ -1,0 +1,162 @@
+{
+    "System Name": "Rental Recommendation System",
+    "System Type": "Academic Hybrid Recommendation Prototype",
+    "Deployment": "Google Colab",
+    "Source Notebook": "05_Final_Rental_Recommendation_System.ipynb",
+    "Artifact Creation Time (UTC)": "2026-11-28T19:53:21.329671+00:00",
+    "Dataset": {
+        "Total Properties": 99403,
+        "Total Features": 27,
+        "Historical Listing Data": true,
+        "Current Availability Verified": false
+    },
+    "User Profiles": {
+        "Historical Users": 5000,
+        "Interaction Type": "Simulated",
+        "Training Interactions": 200000,
+        "Testing Interactions": 50000,
+        "Positive Rating Threshold": 4
+    },
+    "Content-Based Filtering": {
+        "Text Weight": 0.4,
+        "Location Weight": 0.3,
+        "Numeric Weight": 0.3,
+        "Text Matrix Shape": [
+            99403,
+            30000
+        ],
+        "Location Matrix Shape": [
+            99403,
+            2760
+        ],
+        "Numeric Matrix Shape": [
+            99403,
+            4
+        ],
+        "Numeric Features": [
+            "price_log",
+            "bedrooms",
+            "bathrooms",
+            "square_feet_log"
+        ]
+    },
+    "Collaborative Filtering": {
+        "Model": "Matrix Factorization",
+        "Latent Factors": 50,
+        "Supported Properties": 19894,
+        "Supported Users": 5000,
+        "Training Configuration": {
+            "n_factors": 50,
+            "learning_rate": 0.01,
+            "regularization": 0.02,
+            "epochs": 30,
+            "random_seed": 42,
+            "split_random_seed": 2027,
+            "training_interactions": 200000,
+            "training_rmse_history": [
+                0.7285819947847239,
+                0.6688691443102014,
+                0.6312168804942216,
+                0.6054953701039839,
+                0.5864839003450009,
+                0.5714345602602441,
+                0.5588023957239777,
+                0.5477131639358818,
+                0.5375896572589047,
+                0.5280411864476144,
+                0.5187924249930623,
+                0.5096176959451136,
+                0.500330694656728,
+                0.49079925482656434,
+                0.48085815617335487,
+                0.4704172445138614,
+                0.45944042651848715,
+                0.44788177776408744,
+                0.43578355498775606,
+                0.4232438135982771,
+                0.4103830160443354,
+                0.39736210324836385,
+                0.3843417880025787,
+                0.3714734488580271,
+                0.35887906423853466,
+                0.3466567475286903,
+                0.33486681319137324,
+                0.3235924971540882,
+                0.31283922358536,
+                0.3026426073514659
+            ],
+            "training_duration": 10.580950131999998
+        },
+        "Training Data SHA-256": "2db96fcb489f8dd5770b82a8023048bed3b1388d13d89c8533f9b0a1ad22c512",
+        "Test Metrics": {
+            "rmse": 0.5094438879344944,
+            "mae": 0.4052266880360457,
+            "prediction_coverage": 98.282,
+            "baseline_rmse": 0.7510077764797947,
+            "baseline_mae": 0.603666116074154
+        }
+    },
+    "Hybrid Recommendation": {
+        "CBF Weight": 0.5,
+        "CF Weight": 0.5,
+        "Unsupported CF Strategy": "neutral",
+        "Exclude Seen Properties": true
+    },
+    "Keyword Adjustment": {
+        "Base Model Weight": 0.8,
+        "Keyword Weight": 0.2,
+        "Independently Evaluated": false
+    },
+    "Cold Start": {
+        "Default Method": "Preference-Based",
+        "Available Strategies": [
+            "Preference-Based Ranking",
+            "Keyword-Based Ranking",
+            "Constraint-Based Recommendation",
+            "General Catalog Fallback"
+        ],
+        "Preference Score Weights": {
+            "budget": 0.3,
+            "bedrooms": 0.2,
+            "bathrooms": 0.15,
+            "property_size": 0.15,
+            "keywords": 0.2
+        },
+        "Historical CF Predictions": false
+    },
+    "Unified Recommendation": {
+        "Default Method": "Auto",
+        "Available Methods": [
+            "Auto",
+            "CBF",
+            "CF",
+            "Hybrid",
+            "Preference-Based"
+        ],
+        "Available Top-K": [
+            5,
+            10,
+            20
+        ],
+        "Default Top-K": 10
+    },
+    "Functional Testing": {
+        "Previous Selected Test Suites": 15,
+        "Previous Recorded Test Scenarios": 332,
+        "Previous Passed Scenarios": 332,
+        "Final User Journey Tests": 12,
+        "Final User Journey Checks": 204,
+        "Final Passed Journey Checks": 204
+    },
+    "Source Model Files": {
+        "rental_dataset": "final_cleaned_rental_dataset.csv",
+        "cbf_models": "cbf_models.pkl",
+        "text_matrix": "text_matrix.npz",
+        "location_matrix": "location_matrix.npz",
+        "numeric_matrix": "numeric_matrix.npy",
+        "property_ids": "property_ids.npy",
+        "cf_model": "Corrected_Experiment/corrected_mf_model.pkl",
+        "training_interactions": "Corrected_Experiment/corrected_train_interactions.csv"
+    },
+    "System Ready": true
+}

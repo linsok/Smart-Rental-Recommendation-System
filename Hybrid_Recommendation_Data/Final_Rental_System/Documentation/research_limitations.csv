@@ -1,0 +1,12 @@
+﻿Category,Limitation,Future Improvement
+Historical rental dataset,Rental listings are historical and current availability is not verified.,Integrate verified and regularly updated rental property listings.
+Simulated user interactions,The recommendation models were trained using synthetic user interaction data.,Collect consented real user interaction and rental preference data.
+Collaborative Filtering coverage,"Only 19,894 of 99,403 properties have trained Collaborative Filtering factors.",Increase real interaction coverage across the property catalog.
+Neutral CF imputation,Unsupported properties receive a neutral CF score rather than an actual prediction.,Evaluate improved missing-score handling and adaptive Hybrid weighting.
+Top-K recommendation accuracy,Absolute ranking accuracy remains low despite improvements in the corrected Hybrid recommendation experiment.,"Improve interaction realism, candidate generation and learning-to-rank methods."
+Corrected experiment,The corrected interaction split was designed after inspecting the original evaluation.,Use a separate untouched evaluation dataset for independent final validation.
+Cold-start recommendations,Preference-based cold-start scoring has not been independently evaluated using real new-user satisfaction data.,Conduct real-user cold-start evaluation and preference satisfaction studies.
+Keyword similarity,TF-IDF depends on trained vocabulary and does not fully capture semantic meaning.,Evaluate semantic embeddings and natural language preference matching.
+Application scoring weights,The preference-scoring weights and optional 80/20 keyword adjustment are manually defined.,Optimize application-level weights using independent validation data.
+Google Colab deployment,The system is a research prototype with session-dependent execution and storage.,Develop persistent deployment architecture if required in future research.
+Functional testing,Automated test scenarios overlap and do not measure real-world recommendation accuracy.,Conduct independent usability testing and real-user recommendation evaluation.

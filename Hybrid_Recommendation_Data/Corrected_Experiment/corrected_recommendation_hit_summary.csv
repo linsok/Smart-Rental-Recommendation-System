@@ -1,0 +1,10 @@
+Model,K,Evaluated_Users,Users_With_Hits,Total_Relevant_Hits
+CBF,5,4801,2,2
+CBF,10,4801,2,2
+CBF,20,4801,20,20
+CF,5,4801,58,58
+CF,10,4801,87,89
+CF,20,4801,140,147
+Hybrid,5,4801,100,101
+Hybrid,10,4801,159,163
+Hybrid,20,4801,264,275

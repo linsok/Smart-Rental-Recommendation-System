@@ -1,0 +1,16 @@
+{
+    "Python Version": "3.13.18",
+    "Platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "Runtime": "Google Colab",
+    "Package Versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0",
+        "seaborn": "0.13.2",
+        "ipywidgets": "7.7.1",
+        "ipython": "7.34.0"
+    },
+    "Artifact Creation Time (UTC)": "2026-11-28T19:53:21.329671+00:00"
+}
